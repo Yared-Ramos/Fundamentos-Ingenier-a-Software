@@ -146,18 +146,19 @@ body {
 
 .btn-primary {
   background: var(--primary);
-  color: white;
+  color: #ffffff !important;
   padding: 1rem 2.5rem;
   border-radius: 12px;
   text-decoration: none;
   font-weight: 600;
-  box-shadow: 0 10px 15px -3px rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2);
   transition: all 0.2s ease;
 }
 
 .btn-primary:hover {
   transform: translateY(-2px);
   background: var(--primary-hover);
+  color: #ffffff !important;
 }
 
 .btn-secondary {
@@ -178,9 +179,8 @@ body {
 
 /* View Containers */
 .view-container {
-  max-width: 1200px;
-  margin: 4rem auto;
-  padding: 0 2rem;
+  width: 100%;
+  padding: 4rem 5%;
 }
 
 .view-header {
