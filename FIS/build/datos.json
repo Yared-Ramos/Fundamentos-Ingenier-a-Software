@@ -1,4 +1,11 @@
 {
+    "AdministradorFinca": [
+        {
+            "DNI": 12345679,
+            "Nombre": "Paco",
+            "contraseña": "1234"
+        }
+    ],
     "Arrendador": [
         {
             "DNI": 87654321,
